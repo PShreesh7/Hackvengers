@@ -1,0 +1,19 @@
+:root {
+  --primary-red: #E23636;
+  --arc-blue: #00D9FF;
+  --metallic-silver: #C0C0C0;
+  --deep-black: #000000;
+  --dark-gray: #1a1a1a;
+  --accent-purple: #6C3FB5;
+  --success-green: #00FF41;
+}
+
+body {
+  background: var(--deep-black);
+  color: var(--metallic-silver);
+  margin: 0;
+  font-family: 'Rajdhani', Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', 'Rajdhani',
